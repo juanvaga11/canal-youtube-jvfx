@@ -1010,28 +1010,28 @@
      {
       "ruta": {
        "pts": [
-        64,
-        48,
-        56,
-        36,
-        46,
-        28
+        90,
+        40,
+        66,
+        20,
+        50,
+        4
        ],
        "lineas": [
         [
-         56,
+         66,
          "LH · MÁXIMO PROTEGIDO",
          "oro",
          1
         ],
         [
-         60,
+         80,
          "STOP ENCIMA",
          "rojo",
          2
         ],
         [
-         46,
+         50,
          "VENTA EN EL REBOTE",
          "rojo",
          2

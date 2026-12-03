@@ -111,7 +111,7 @@ escenas = [
     esc("v13_venta",
         "Y en una venta es el espejo. Si el oro hace un máximo más bajo y luego un mínimo más bajo, no buscas compras porque ya bajó mucho. Esperas un rebote, vendes, y pones el stop encima del máximo protegido. Si el precio cierra con cuerpo por encima de ese máximo, la idea de venta se cancela.",
         [{"pill": "🥇 Y EN UNA VENTA, EL ESPEJO", "s": 0},
-         {"ruta": {"pts": [64, 48, 56, 36, 46, 28], "lineas": [[56, "LH · MÁXIMO PROTEGIDO", O, 1], [60, "STOP ENCIMA", R, 2], [46, "VENTA EN EL REBOTE", R, 2]], "w": 1000, "h": 320, "color": R}},
+         {"ruta": {"pts": [90, 40, 66, 20, 50, 4], "lineas": [[66, "LH · MÁXIMO PROTEGIDO", O, 1], [80, "STOP ENCIMA", R, 2], [50, "VENTA EN EL REBOTE", R, 2]], "w": 1000, "h": 320, "color": R}},
          {"p": "Cierra con cuerpo encima → <b class='oro'>se cancela la venta</b>", "s": 3}]),
     esc("v13_temporalidad",
         "Recuerda lo que vimos de temporalidades. Un máximo en cuatro horas pesa mucho más que uno en cinco minutos. Por eso marca primero la estructura en cuatro horas o en una hora, y solo después baja a temporalidades menores. Si marcas en un minuto, vas a ver estructura cambiando cada rato y te vas a volver loco.",
