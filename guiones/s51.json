@@ -1,0 +1,54 @@
+{
+ "id": "s51",
+ "formato": "vertical",
+ "titulo": "HH, HL, LH, LL: lee cualquier gráfico en 30 segundos 📊 #trading #shorts",
+ "desde": "v13",
+ "escenas": [
+  {
+   "v": "s51_a",
+   "texto": "Cuatro letras para leer cualquier gráfico.",
+   "vis": {
+    "t": "gancho",
+    "emoji": "📊",
+    "titulo": "<span class='oro'>4 etiquetas</span> para leer cualquier gráfico"
+   }
+  },
+  {
+   "v": "s51_b",
+   "texto": "Máximos y mínimos más altos: alcista. Máximos y mínimos más bajos: bajista.",
+   "vis": {
+    "t": "vs",
+    "a": [
+     "📈",
+     "Alcista",
+     "HH · HL",
+     "verde"
+    ],
+    "b": [
+     "📉",
+     "Bajista",
+     "LH · LL",
+     "rojo"
+    ],
+    "s_a": 0,
+    "s_b": 1
+   }
+  },
+  {
+   "v": "s51_c",
+   "texto": "Y si quedan al mismo nivel, es rango. Ahí, mejor espera.",
+   "vis": {
+    "t": "texto",
+    "emoji": "↔️",
+    "titulo": "Al mismo nivel = <span class='oro'>rango</span>"
+   }
+  },
+  {
+   "v": "s51_cta",
+   "texto": "Mira el video completo en mi canal. Y sígueme para más.",
+   "vis": {
+    "t": "cta"
+   }
+  }
+ ]
+}

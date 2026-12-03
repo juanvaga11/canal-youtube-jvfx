@@ -1,0 +1,1315 @@
+{
+ "id": "v13",
+ "formato": "horizontal",
+ "titulo": "Máximos y mínimos: cómo leer la estructura",
+ "escenas": [
+  {
+   "v": "v13_gancho",
+   "texto": "Dos personas miran el mismo gráfico. Una ve una tendencia clara y sabe dónde comprar. La otra solo ve rayas que suben y bajan, y entra donde le da la corazonada. La diferencia no es un indicador secreto. Es saber leer los máximos y los mínimos. Y hoy lo aprendes paso a paso.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "emoji": "👀",
+      "fs": 110,
+      "s": 0
+     },
+     {
+      "row": [
+       {
+        "col": [
+         {
+          "pill": "✅ LEE LA ESTRUCTURA",
+          "color": "verde"
+         },
+         {
+          "ruta": {
+           "pts": [
+            20,
+            34,
+            28,
+            44,
+            37,
+            54,
+            47,
+            64
+           ],
+           "lineas": [
+            [
+             37,
+             "COMPRA AQUÍ",
+             "verde",
+             1
+            ]
+           ],
+           "w": 520,
+           "h": 230,
+           "color": "verde"
+          }
+         }
+        ],
+        "w": 560,
+        "s": 1
+       },
+       {
+        "col": [
+         {
+          "pill": "🎲 CORAZONADA",
+          "color": "rojo"
+         },
+         {
+          "ruta": {
+           "pts": [
+            40,
+            52,
+            38,
+            50,
+            44,
+            58,
+            41,
+            49
+           ],
+           "w": 520,
+           "h": 230,
+           "color": "rojo"
+          }
+         }
+        ],
+        "w": 560,
+        "s": 2
+       }
+      ],
+      "gap": 40
+     },
+     {
+      "h2": "La clave: <span class='oro'>máximos y mínimos</span>",
+      "s": 4,
+      "fs": 58
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "intro",
+   "texto": ""
+  },
+  {
+   "v": "v13_marca",
+   "texto": "Bienvenido a JulianVal.fx. Este es el video trece de la serie, y seguimos en el módulo dos, estructura de mercado. En el video anterior viste las tendencias. Hoy vas a aprender a marcar los puntos que forman esas tendencias, porque todo lo que viene después, incluido SMC, se construye sobre esto.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "logo": 1,
+      "h": 260
+     },
+     {
+      "cards": [
+       {
+        "val": "Estructura de mercado",
+        "lbl": "Módulo 2",
+        "ico": "",
+        "w": 520,
+        "fs": 50,
+        "sub": ""
+       },
+       {
+        "val": "#13",
+        "lbl": "Video",
+        "ico": "",
+        "w": 300,
+        "fs": 50,
+        "sub": "",
+        "color": "oro"
+       }
+      ],
+      "s": 1
+     },
+     {
+      "p": "Hoy: <b class='oro'>máximos y mínimos</b> · la base de SMC",
+      "s": 3
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_que_es",
+   "texto": "Primero, ¿qué es un máximo y qué es un mínimo? Un máximo es el punto más alto que alcanza el precio antes de darse la vuelta y bajar. Un mínimo es el punto más bajo antes de darse la vuelta y subir. Son los picos y los valles del gráfico, como las montañas y los valles de un paisaje.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "¿QUÉ SON?",
+      "s": 0
+     },
+     {
+      "ruta": {
+       "pts": [
+        30,
+        52,
+        36,
+        58,
+        40
+       ],
+       "lineas": [
+        [
+         58,
+         "MÁXIMO · PICO",
+         "rojo",
+         1
+        ],
+        [
+         36,
+         "MÍNIMO · VALLE",
+         "verde",
+         2
+        ]
+       ],
+       "w": 1000,
+       "h": 320,
+       "color": "oro"
+      }
+     },
+     {
+      "p": "⛰️ Picos y valles del gráfico",
+      "s": 3
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_giro",
+   "texto": "La palabra clave es giro. No cualquier punto alto es un máximo. Es un máximo porque el precio llegó ahí y se devolvió. En inglés se les llama swing high y swing low, puntos de giro. Si el precio sigue subiendo sin devolverse, todavía no hay máximo marcado.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "🔄 PUNTOS DE GIRO",
+      "s": 0
+     },
+     {
+      "row": [
+       {
+        "pill": "SWING HIGH · MÁXIMO"
+       },
+       {
+        "pill": "SWING LOW · MÍNIMO"
+       }
+      ],
+      "s": 2,
+      "gap": 16
+     },
+     {
+      "h2": "Es máximo <span class='oro'>porque se devolvió</span>",
+      "s": 1,
+      "fs": 56
+     },
+     {
+      "p": "Si sigue subiendo, <b class='oro'>todavía no hay máximo</b>",
+      "s": 3
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_tres_velas",
+   "texto": "¿Cómo lo marcas sin enredarte? Usa la regla de las tres velas. Un máximo es una vela cuyo punto más alto supera al de la vela de la izquierda y al de la vela de la derecha. Un mínimo es al revés, una vela con el punto más bajo que sus dos vecinas. Es simple y te sirve en cualquier temporalidad.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "📏 LA REGLA DE LAS 3 VELAS",
+      "s": 0
+     },
+     {
+      "row": [
+       {
+        "col": [
+         {
+          "pill": "MÁXIMO",
+          "color": "rojo"
+         },
+         {
+          "velas": {
+           "v": [
+            [
+             10,
+             14,
+             15,
+             9
+            ],
+            [
+             14,
+             18,
+             20,
+             13
+            ],
+            [
+             18,
+             15,
+             18.5,
+             14
+            ]
+           ],
+           "w": 360,
+           "h": 260,
+           "resaltar": 1
+          }
+         }
+        ],
+        "w": 420,
+        "s": 1
+       },
+       {
+        "col": [
+         {
+          "pill": "MÍNIMO",
+          "color": "verde"
+         },
+         {
+          "velas": {
+           "v": [
+            [
+             18,
+             14,
+             19,
+             13
+            ],
+            [
+             14,
+             11,
+             15,
+             8
+            ],
+            [
+             11,
+             15,
+             16,
+             10.5
+            ]
+           ],
+           "w": 360,
+           "h": 260,
+           "resaltar": 1
+          }
+         }
+        ],
+        "w": 420,
+        "s": 2
+       }
+      ],
+      "gap": 80
+     },
+     {
+      "p": "Funciona en <b class='oro'>cualquier temporalidad</b>",
+      "s": 3
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_relevantes",
+   "texto": "Pero ojo, con esa regla vas a encontrar muchísimos puntos. No todos importan. Los máximos y mínimos relevantes son los que provocaron un movimiento claro. Si después de un mínimo el precio subió con fuerza y rompió algo, ese mínimo es importante. Las pequeñas ondas en el medio son ruido.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "⚠️ NO TODOS IMPORTAN",
+      "s": 0,
+      "color": "rojo"
+     },
+     {
+      "cards": [
+       {
+        "val": "Provocaron un movimiento claro",
+        "lbl": "Relevantes",
+        "ico": "",
+        "w": 560,
+        "fs": 40,
+        "sub": "",
+        "color": "verde",
+        "s": 2
+       },
+       {
+        "val": "Ondas pequeñas en el medio",
+        "lbl": "Ruido",
+        "ico": "",
+        "w": 520,
+        "fs": 40,
+        "sub": "",
+        "color": "rojo",
+        "s": 4
+       }
+      ]
+     },
+     {
+      "ruta": {
+       "pts": [
+        20,
+        26,
+        23,
+        27,
+        22,
+        50,
+        46,
+        64
+       ],
+       "lineas": [
+        [
+         22,
+         "MÍNIMO RELEVANTE",
+         "verde",
+         3
+        ]
+       ],
+       "w": 1000,
+       "h": 260,
+       "color": "oro"
+      },
+      "s": 1
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_impulso",
+   "texto": "Para separar lo importante del ruido, piensa en impulsos y retrocesos. Un impulso es un movimiento fuerte, con velas grandes, a favor de la tendencia. Un retroceso es la pausa, más lento, en contra. Los máximos y mínimos que vale la pena marcar están al final de cada impulso y al final de cada retroceso.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "IMPULSO vs RETROCESO",
+      "s": 0
+     },
+     {
+      "cards": [
+       {
+        "val": "Fuerte · velas grandes",
+        "lbl": "🚀 Impulso",
+        "ico": "",
+        "w": 480,
+        "fs": 42,
+        "sub": "",
+        "color": "verde",
+        "s": 1
+       },
+       {
+        "val": "Lento · en contra",
+        "lbl": "⏸️ Retroceso",
+        "ico": "",
+        "w": 480,
+        "fs": 42,
+        "sub": "",
+        "color": "oro",
+        "s": 2
+       }
+      ]
+     },
+     {
+      "ruta": {
+       "pts": [
+        20,
+        48,
+        38,
+        66,
+        56,
+        84
+       ],
+       "lineas": [
+        [
+         48,
+         "FIN DEL IMPULSO",
+         "verde",
+         3
+        ],
+        [
+         38,
+         "FIN DEL RETROCESO",
+         "oro",
+         3
+        ]
+       ],
+       "w": 1000,
+       "h": 280,
+       "color": "verde"
+      },
+      "s": 3
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_etiquetas",
+   "texto": "Ahora le ponemos nombre a cada punto, comparándolo con el anterior del mismo tipo. Si un máximo es más alto que el máximo anterior, es un máximo más alto. Si es más bajo, es un máximo más bajo. Y lo mismo con los mínimos. Con eso tienes cuatro etiquetas, y con esas cuatro lees cualquier gráfico.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "🏷️ LAS 4 ETIQUETAS",
+      "s": 0
+     },
+     {
+      "cards": [
+       {
+        "val": "HH",
+        "lbl": "Máximo más alto",
+        "ico": "",
+        "w": 300,
+        "fs": 64,
+        "sub": "",
+        "color": "verde",
+        "s": 1
+       },
+       {
+        "val": "LH",
+        "lbl": "Máximo más bajo",
+        "ico": "",
+        "w": 300,
+        "fs": 64,
+        "sub": "",
+        "color": "rojo",
+        "s": 2
+       },
+       {
+        "val": "HL",
+        "lbl": "Mínimo más alto",
+        "ico": "",
+        "w": 300,
+        "fs": 64,
+        "sub": "",
+        "color": "verde",
+        "s": 3
+       },
+       {
+        "val": "LL",
+        "lbl": "Mínimo más bajo",
+        "ico": "",
+        "w": 300,
+        "fs": 64,
+        "sub": "",
+        "color": "rojo",
+        "s": 3
+       }
+      ],
+      "gap": 24
+     },
+     {
+      "p": "Siempre comparas con <b class='oro'>el anterior del mismo tipo</b>",
+      "s": 4
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_alcista",
+   "texto": "Así se ve una estructura alcista. Mínimo, máximo más alto, mínimo más alto, máximo más alto otra vez. Escalones que suben. Mientras se repita ese patrón, la estructura está sana y los compradores tienen el control.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "📈 ESTRUCTURA ALCISTA",
+      "s": 0,
+      "color": "verde"
+     },
+     {
+      "ruta": {
+       "pts": [
+        20,
+        34,
+        28,
+        44,
+        37,
+        54,
+        47,
+        64
+       ],
+       "lineas": [
+        [
+         44,
+         "HH",
+         "verde",
+         1
+        ],
+        [
+         37,
+         "HL",
+         "oro",
+         1
+        ],
+        [
+         64,
+         "HH",
+         "verde",
+         2
+        ]
+       ],
+       "w": 1000,
+       "h": 340,
+       "color": "verde"
+      }
+     },
+     {
+      "p": "Escalones que suben · <b class='verde'>mandan los compradores</b>",
+      "s": 2
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_bajista",
+   "texto": "Y una estructura bajista es el espejo. Máximo más bajo, mínimo más bajo, rebote que no alcanza el máximo anterior, y otra caída. Escalones que bajan. Aquí los vendedores tienen el control.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "📉 ESTRUCTURA BAJISTA",
+      "s": 0,
+      "color": "rojo"
+     },
+     {
+      "ruta": {
+       "pts": [
+        64,
+        50,
+        57,
+        40,
+        47,
+        30,
+        37,
+        20
+       ],
+       "lineas": [
+        [
+         57,
+         "LH",
+         "oro",
+         1
+        ],
+        [
+         40,
+         "LL",
+         "rojo",
+         1
+        ],
+        [
+         30,
+         "LL",
+         "rojo",
+         2
+        ]
+       ],
+       "w": 1000,
+       "h": 340,
+       "color": "rojo"
+      }
+     },
+     {
+      "p": "Escalones que bajan · <b class='rojo'>mandan los vendedores</b>",
+      "s": 2
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_protegido",
+   "texto": "Hay un punto que vale oro, el mínimo protegido. En una tendencia alcista, es el mínimo que dio origen al último máximo más alto. Mientras ese mínimo no se rompa, la tendencia sigue viva. Por eso los profesionales ponen el stop loss debajo de él, y no en cualquier lado.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "🛡️ EL MÍNIMO PROTEGIDO",
+      "s": 0,
+      "color": "oro"
+     },
+     {
+      "ruta": {
+       "pts": [
+        20,
+        36,
+        28,
+        48,
+        38,
+        62
+       ],
+       "lineas": [
+        [
+         38,
+         "MÍNIMO PROTEGIDO",
+         "oro",
+         1
+        ],
+        [
+         34,
+         "STOP LOSS DEBAJO",
+         "rojo",
+         3
+        ]
+       ],
+       "w": 1000,
+       "h": 340,
+       "color": "verde"
+      }
+     },
+     {
+      "p": "Si no se rompe, <b class='verde'>la tendencia sigue viva</b>",
+      "s": 2
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_maximo_protegido",
+   "texto": "En una tendencia bajista es al revés. El máximo protegido es el que dio origen al último mínimo más bajo. Si el precio lo rompe hacia arriba, los vendedores perdieron el control.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "🛡️ EL MÁXIMO PROTEGIDO",
+      "s": 0,
+      "color": "oro"
+     },
+     {
+      "ruta": {
+       "pts": [
+        64,
+        48,
+        56,
+        38,
+        46,
+        24
+       ],
+       "lineas": [
+        [
+         46,
+         "MÁXIMO PROTEGIDO",
+         "oro",
+         1
+        ]
+       ],
+       "w": 1000,
+       "h": 320,
+       "color": "rojo"
+      }
+     },
+     {
+      "p": "Si lo rompe hacia arriba, <b class='rojo'>los vendedores perdieron el control</b>",
+      "s": 2
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_cierre_vela",
+   "texto": "Ahora, ¿qué cuenta como ruptura? Aquí se equivoca mucha gente. Una mecha que pasa un poquito por encima de un máximo no es una ruptura confirmada. Para mí, la ruptura cuenta cuando una vela cierra con el cuerpo más allá del nivel. Una mecha que pasa y se devuelve muchas veces es una trampa para sacar a los demás.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "¿QUÉ CUENTA COMO RUPTURA?",
+      "s": 0
+     },
+     {
+      "row": [
+       {
+        "col": [
+         {
+          "pill": "❌ SOLO MECHA",
+          "color": "rojo"
+         },
+         {
+          "velas": {
+           "v": [
+            [
+             10,
+             14,
+             15,
+             9
+            ],
+            [
+             14,
+             13,
+             20,
+             12.5
+            ],
+            [
+             13,
+             11,
+             14,
+             10
+            ]
+           ],
+           "w": 360,
+           "h": 250,
+           "zona": [
+            17.8,
+            18.2
+           ]
+          }
+         }
+        ],
+        "w": 420,
+        "s": 2
+       },
+       {
+        "col": [
+         {
+          "pill": "✅ CIERRE CON CUERPO",
+          "color": "verde"
+         },
+         {
+          "velas": {
+           "v": [
+            [
+             10,
+             14,
+             15,
+             9
+            ],
+            [
+             14,
+             20,
+             21,
+             13.5
+            ],
+            [
+             20,
+             22,
+             23,
+             19
+            ]
+           ],
+           "w": 360,
+           "h": 250,
+           "zona": [
+            17.8,
+            18.2
+           ]
+          }
+         }
+        ],
+        "w": 420,
+        "s": 3
+       }
+      ],
+      "gap": 80
+     },
+     {
+      "p": "Mecha que pasa y se devuelve = <b class='rojo'>posible trampa</b>",
+      "s": 4
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_ruptura_tipos",
+   "texto": "Y cuando la ruptura es con cuerpo, puede significar dos cosas. Si rompe a favor de la tendencia, por ejemplo un nuevo máximo en una alcista, la tendencia continúa. Si rompe en contra, por ejemplo el mínimo protegido, es una señal de posible cambio. En SMC a estas rupturas se les llama BOS y CHoCH, y les dedico los videos dieciocho y diecinueve.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "2 TIPOS DE RUPTURA",
+      "s": 0
+     },
+     {
+      "cards": [
+       {
+        "val": "La tendencia continúa",
+        "lbl": "A favor",
+        "ico": "",
+        "w": 520,
+        "fs": 42,
+        "sub": "",
+        "color": "verde",
+        "s": 1
+       },
+       {
+        "val": "Posible cambio",
+        "lbl": "Rompe el protegido",
+        "ico": "",
+        "w": 520,
+        "fs": 42,
+        "sub": "",
+        "color": "rojo",
+        "s": 2
+       }
+      ]
+     },
+     {
+      "row": [
+       {
+        "pill": "BOS · VIDEO #18"
+       },
+       {
+        "pill": "CHoCH · VIDEO #19"
+       }
+      ],
+      "s": 3,
+      "gap": 16
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_ejemplo",
+   "texto": "Veamos un ejemplo con el euro dólar en una hora. El precio hace un mínimo en uno punto cero ochocientos, sube a uno punto cero ochocientos cincuenta, retrocede a uno punto cero ochocientos veinte y sube a uno punto cero ochocientos noventa. Ese retroceso hizo un mínimo más alto, y el nuevo máximo cerró por encima del anterior. Estructura alcista. El mínimo protegido ahora es uno punto cero ochocientos veinte.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "💶 EJEMPLO EURUSD · H1",
+      "s": 0
+     },
+     {
+      "ruta": {
+       "pts": [
+        1.08,
+        1.085,
+        1.082,
+        1.089
+       ],
+       "lineas": [
+        [
+         1.085,
+         "MÁXIMO 1.0850",
+         "oro",
+         1
+        ],
+        [
+         1.082,
+         "HL · PROTEGIDO 1.0820",
+         "verde",
+         2
+        ],
+        [
+         1.089,
+         "HH 1.0890",
+         "verde",
+         3
+        ]
+       ],
+       "w": 1000,
+       "h": 360,
+       "color": "verde"
+      },
+      "s": 1
+     },
+     {
+      "p": "Estructura <b class='verde'>alcista</b> · protegido en <b class='oro'>1.0820</b>",
+      "s": 4
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_ejemplo_plan",
+   "texto": "¿Qué haces con esa lectura? No compras en uno punto cero ochocientos noventa, en todo el máximo. Esperas un retroceso hacia una zona interesante, y pones el stop debajo de uno punto cero ochocientos veinte. Así tu riesgo está protegido por la propia estructura. Y si el precio rompe ese mínimo con cuerpo, ya no buscas compras.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "🧭 ¿QUÉ HAGO CON ESTO?",
+      "s": 0
+     },
+     {
+      "chk": [
+       [
+        0,
+        "No compres en todo el máximo",
+        "x"
+       ],
+       [
+        1,
+        "Espera el retroceso",
+        "num"
+       ],
+       [
+        1,
+        "Stop debajo del mínimo protegido",
+        "num"
+       ],
+       [
+        3,
+        "Si lo rompe con cuerpo, ya no compras",
+        "num"
+       ]
+      ],
+      "fs": 42
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_temporalidad",
+   "texto": "Recuerda lo que vimos de temporalidades. Un máximo en cuatro horas pesa mucho más que uno en cinco minutos. Por eso marca primero la estructura en cuatro horas o en una hora, y solo después baja a temporalidades menores. Si marcas en un minuto, vas a ver estructura cambiando cada rato y te vas a volver loco.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "⏱️ NO TODOS PESAN IGUAL",
+      "s": 0
+     },
+     {
+      "cards": [
+       {
+        "val": "Pesa mucho",
+        "lbl": "Máximo en H4",
+        "ico": "",
+        "w": 440,
+        "fs": 48,
+        "sub": "",
+        "color": "verde",
+        "s": 1
+       },
+       {
+        "val": "Pesa poco",
+        "lbl": "Máximo en M5",
+        "ico": "",
+        "w": 440,
+        "fs": 48,
+        "sub": "",
+        "color": "rojo",
+        "s": 1
+       }
+      ]
+     },
+     {
+      "p": "Marca primero <b class='oro'>H4 y H1</b> · luego baja",
+      "s": 2
+     },
+     {
+      "p": "En M1 la estructura cambia cada rato 🤯",
+      "s": 3
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_como_marcar",
+   "texto": "Te dejo mi forma de marcar en MetaTrader. Aleja el gráfico. Busca el giro más claro de la izquierda. Marca con una línea horizontal cada máximo y cada mínimo relevante. Escribe encima HH, HL, LH o LL. Y borra lo que sobre. Menos líneas es más claridad.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "✏️ CÓMO MARCO EN MT5",
+      "s": 0
+     },
+     {
+      "chk": [
+       [
+        1,
+        "Aleja el gráfico",
+        "num"
+       ],
+       [
+        2,
+        "Busca el giro más claro de la izquierda",
+        "num"
+       ],
+       [
+        3,
+        "Línea en cada máximo y mínimo relevante",
+        "num"
+       ],
+       [
+        4,
+        "Escribe HH · HL · LH · LL",
+        "num"
+       ],
+       [
+        5,
+        "Borra lo que sobre",
+        "num"
+       ]
+      ],
+      "fs": 42
+     },
+     {
+      "pill": "MENOS LÍNEAS = MÁS CLARIDAD",
+      "s": 6,
+      "color": "oro"
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_lateral",
+   "texto": "¿Y si los máximos y mínimos no son ni más altos ni más bajos? Si los máximos quedan más o menos al mismo nivel y los mínimos también, el mercado está en rango. No hay estructura clara. Ahí lo mejor, si estás empezando, es esperar a que rompa con cuerpo por arriba o por abajo.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "↔️ SIN ESTRUCTURA CLARA",
+      "s": 0
+     },
+     {
+      "ruta": {
+       "pts": [
+        40,
+        56,
+        42,
+        57,
+        41,
+        55,
+        42
+       ],
+       "lineas": [
+        [
+         57,
+         "MÁXIMOS IGUALES",
+         "rojo",
+         1
+        ],
+        [
+         41,
+         "MÍNIMOS IGUALES",
+         "verde",
+         1
+        ]
+       ],
+       "w": 1000,
+       "h": 300,
+       "color": "oro"
+      }
+     },
+     {
+      "p": "Rango → <b class='oro'>espera la ruptura con cuerpo</b>",
+      "s": 2
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_errores",
+   "texto": "Los errores más comunes son cuatro. Marcar cada pequeña onda y llenar el gráfico de líneas. Tomar una mecha como si fuera una ruptura. Marcar solo en temporalidades muy bajas. Y poner el stop en un número redondo cualquiera, en vez de detrás de un mínimo o un máximo relevante.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "ERRORES COMUNES",
+      "s": 0,
+      "color": "rojo"
+     },
+     {
+      "chk": [
+       [
+        1,
+        "Marcar cada pequeña onda",
+        "x"
+       ],
+       [
+        2,
+        "Tomar una mecha como ruptura",
+        "x"
+       ],
+       [
+        3,
+        "Marcar solo en M1 o M5",
+        "x"
+       ],
+       [
+        4,
+        "Stop en un número cualquiera",
+        "x"
+       ]
+      ],
+      "fs": 42
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_comentarios",
+   "texto": "Cuéntame en los comentarios. En el oro, en cuatro horas, ¿el último mínimo relevante fue un mínimo más alto o un mínimo más bajo que el anterior? Escríbeme HL o LL, y vamos a ver cómo lo estás leyendo.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "emoji": "💬"
+     },
+     {
+      "h2": "<span class='oro'>ORO</span> en H4: ¿el último mínimo fue…?",
+      "s": 1,
+      "fs": 60
+     },
+     {
+      "row": [
+       {
+        "pill": "HL · MÁS ALTO",
+        "color": "verde"
+       },
+       {
+        "pill": "LL · MÁS BAJO",
+        "color": "rojo"
+       }
+      ],
+      "s": 2,
+      "gap": 16
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_ejercicio",
+   "texto": "Tu ejercicio en demo. Abre el oro en cuatro horas. Marca los últimos seis máximos y mínimos relevantes. Ponle a cada uno su etiqueta. Encuentra el mínimo o el máximo protegido. Y escribe qué pasaría con la estructura si el precio lo rompe con cuerpo.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "📝 EJERCICIO EN DEMO",
+      "s": 0
+     },
+     {
+      "chk": [
+       [
+        1,
+        "Oro en H4",
+        "num"
+       ],
+       [
+        2,
+        "Marca 6 máximos y mínimos relevantes",
+        "num"
+       ],
+       [
+        3,
+        "Etiqueta: HH · HL · LH · LL",
+        "num"
+       ],
+       [
+        4,
+        "Encuentra el protegido",
+        "num"
+       ],
+       [
+        5,
+        "¿Qué pasa si se rompe con cuerpo?",
+        "num"
+       ]
+      ],
+      "fs": 42
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_resumen",
+   "texto": "Resumamos. Un máximo o un mínimo es un punto de giro. Marca solo los relevantes, al final de cada impulso y de cada retroceso. Compara cada uno con el anterior y ponle su etiqueta. Cuida el mínimo o el máximo protegido. Y una ruptura cuenta cuando la vela cierra con cuerpo, no con una mecha.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "RESUMEN",
+      "s": 0
+     },
+     {
+      "chk": [
+       [
+        1,
+        "Máximo o mínimo = <b class='oro'>punto de giro</b>"
+       ],
+       [
+        2,
+        "Solo los relevantes"
+       ],
+       [
+        3,
+        "Etiqueta: HH · HL · LH · LL"
+       ],
+       [
+        4,
+        "Cuida el <b class='oro'>protegido</b>"
+       ],
+       [
+        5,
+        "Ruptura = <b class='verde'>cierre con cuerpo</b>"
+       ]
+      ],
+      "fs": 40,
+      "gap": 16
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_cierre",
+   "texto": "En el siguiente video vamos a ver soportes y resistencias, y por qué es mejor pensar en zonas y no en líneas exactas. Suscríbete y activa la campanita para no perderte la serie. Y si estás empezando, te tengo un regalo. La guía gratis con los cinco errores que hacen perder a todo principiante. Escanea el código o entra al enlace de la descripción, y escríbeme la palabra regalo. Nos vemos en el próximo video.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "SIGUIENTE VIDEO",
+      "s": 0
+     },
+     {
+      "cards": [
+       {
+        "val": "#14 · Soportes y resistencias <span class='oro'>vs zonas</span>",
+        "lbl": "",
+        "ico": "",
+        "w": 1200,
+        "fs": 44,
+        "sub": ""
+       }
+      ],
+      "s": 0
+     },
+     {
+      "row": [
+       {
+        "col": [
+         {
+          "pill": "▶ SUSCRÍBETE",
+          "st": "background:#EF4444;border-color:#EF4444;color:#fff"
+         },
+         {
+          "pill": "🔔 ACTIVA LA CAMPANITA"
+         }
+        ],
+        "w": 560,
+        "s": 1
+       },
+       {
+        "qr": 1,
+        "s": 2,
+        "tam": 210
+       }
+      ],
+      "gap": 50
+     },
+     {
+      "p": "Contenido educativo, no es asesoría financiera. El trading implica riesgo.",
+      "fs": 22
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "outro",
+   "texto": ""
+  }
+ ]
+}

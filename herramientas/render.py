@@ -53,8 +53,10 @@ def main(guion, salida):
     shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
 
     # 1) Voz y tiempos
-    pistas, segmentos, t = [], [], 0.35
-    pistas.append(np.zeros(int(0.35 * SR), np.int16))
+    # Shorts: el gancho arranca de una (sin silencio ni pantalla oscura al inicio)
+    ini0 = 0.08 if vertical else 0.35
+    pistas, segmentos, t = [], [], ini0
+    pistas.append(np.zeros(int(ini0 * SR), np.int16))
     intro_ini = outro_ini = None
     for i, esc in enumerate(d["escenas"]):
         if esc["v"] in CLIPS:
@@ -171,7 +173,8 @@ def main(guion, salida):
         filtro += f"[b{len(pops)}]"
     else:
         filtro += ","
-    filtro += f"format=yuv420p,fade=t=in:st=0:d=0.4,fade=t=out:st={total - 0.5:.2f}:d=0.5[v]"
+    fade_in = "" if vertical else "fade=t=in:st=0:d=0.4,"
+    filtro += f"format=yuv420p,{fade_in}fade=t=out:st={total - 0.5:.2f}:d=0.5[v]"
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{tmp}/lista.txt", "-i", f"{tmp}/voz.wav", *entradas,
            "-filter_complex", filtro, "-map", "[v]", "-map", "1:a",
            "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000",

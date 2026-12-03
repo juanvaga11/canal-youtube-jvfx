@@ -1,0 +1,65 @@
+{
+ "id": "s50",
+ "formato": "vertical",
+ "titulo": "Dónde poner el STOP LOSS (no en cualquier número) 🛡️ #trading #shorts",
+ "desde": "v13",
+ "escenas": [
+  {
+   "v": "s50_a",
+   "texto": "Tu stop loss no va en un número cualquiera.",
+   "vis": {
+    "t": "gancho",
+    "emoji": "🛡️",
+    "titulo": "Tu stop <span class='rojo'>no va</span> en cualquier número"
+   }
+  },
+  {
+   "v": "s50_b",
+   "texto": "En tendencia alcista, búscalo debajo del mínimo que dio origen al último máximo. Se llama mínimo protegido.",
+   "vis": {
+    "t": "ruta",
+    "pts": [
+     20,
+     36,
+     28,
+     48,
+     38,
+     62
+    ],
+    "lineas": [
+     [
+      38,
+      "MÍNIMO PROTEGIDO",
+      "oro",
+      0
+     ],
+     [
+      34,
+      "STOP LOSS DEBAJO",
+      "rojo",
+      1
+     ]
+    ],
+    "color": "verde",
+    "sub": "Mínimo protegido",
+    "s_sub": 0
+   }
+  },
+  {
+   "v": "s50_c",
+   "texto": "Mientras no se rompa, la tendencia sigue viva.",
+   "vis": {
+    "t": "texto",
+    "emoji": "📈",
+    "titulo": "Si no se rompe, <span class='verde'>sigue viva</span>"
+   }
+  },
+  {
+   "v": "s50_cta",
+   "texto": "Mira el video completo en mi canal. Y sígueme para más.",
+   "vis": {
+    "t": "cta"
+   }
+  }
+ ]
+}

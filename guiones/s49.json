@@ -1,0 +1,69 @@
+{
+ "id": "s49",
+ "formato": "vertical",
+ "titulo": "¿Esa mecha rompió el máximo? 🕯️ NO siempre #trading #shorts",
+ "desde": "v13",
+ "escenas": [
+  {
+   "v": "s49_a",
+   "texto": "Esa mecha no rompió nada.",
+   "vis": {
+    "t": "gancho",
+    "emoji": "🕯️",
+    "titulo": "Esa mecha <span class='rojo'>no rompió</span> nada"
+   }
+  },
+  {
+   "v": "s49_b",
+   "texto": "Si la vela pasa el máximo solo con la mecha y se devuelve, no es ruptura. Muchas veces es una trampa para sacar a los demás.",
+   "vis": {
+    "t": "velas",
+    "pill": "❌ SOLO MECHA",
+    "velas": [
+     [
+      10,
+      14,
+      15,
+      9
+     ],
+     [
+      14,
+      13,
+      20,
+      12.5
+     ],
+     [
+      13,
+      11,
+      14,
+      10
+     ]
+    ],
+    "zona": [
+     17.8,
+     18.2
+    ],
+    "w": 760,
+    "h": 620,
+    "sub": "Pasa y se devuelve = trampa",
+    "s_sub": 1
+   }
+  },
+  {
+   "v": "s49_c",
+   "texto": "La ruptura cuenta cuando la vela cierra con el cuerpo por encima.",
+   "vis": {
+    "t": "texto",
+    "emoji": "✅",
+    "titulo": "Cuenta el <span class='oro'>cierre con cuerpo</span>"
+   }
+  },
+  {
+   "v": "s49_cta",
+   "texto": "Mira el video completo en mi canal. Y sígueme para más.",
+   "vis": {
+    "t": "cta"
+   }
+  }
+ ]
+}

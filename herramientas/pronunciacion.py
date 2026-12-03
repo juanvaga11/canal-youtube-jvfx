@@ -42,6 +42,9 @@ CAMBIOS = {
     r"\bStep\b": "Estep",
     r"\bbitcoin\b": "bítcoin",
     r"\bShorts?\b": "Shorts",
+    r"\bswing high\b": "suing jai", r"\bswing low\b": "suing lou",
+    r"\bhigher high\b": "jáier jai", r"\bhigher low\b": "jáier lou", r"\blower high\b": "lóuer jai", r"\blower low\b": "lóuer lou",
+    r"\bHH\b": "hache hache", r"\bHL\b": "hache ele", r"\bLH\b": "ele hache", r"\bLL\b": "ele ele",
     r"\bBuy\b": "Bai", r"\bSell\b": "Sel", r"\bLimit\b": "Límit", r"\bStop\b": "Estop",
 }
 def aplicar(texto):
