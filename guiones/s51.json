@@ -35,6 +35,15 @@
    }
   },
   {
+   "v": "s51_x",
+   "texto": "Compara siempre cada máximo con el máximo anterior, y cada mínimo con el mínimo anterior.",
+   "vis": {
+    "t": "texto",
+    "emoji": "🔎",
+    "titulo": "Compara con <span class='oro'>el anterior</span>"
+   }
+  },
+  {
    "v": "s51_c",
    "texto": "Y si quedan al mismo nivel, es rango. Ahí, mejor espera.",
    "vis": {

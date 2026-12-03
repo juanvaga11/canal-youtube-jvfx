@@ -415,21 +415,21 @@
       "ruta": {
        "pts": [
         20,
-        48,
-        38,
-        66,
-        56,
-        84
+        70,
+        40,
+        90,
+        60,
+        110
        ],
        "lineas": [
         [
-         48,
+         70,
          "FIN DEL IMPULSO",
          "verde",
          3
         ],
         [
-         38,
+         40,
          "FIN DEL RETROCESO",
          "oro",
          3
@@ -615,6 +615,49 @@
      {
       "p": "Escalones que bajan · <b class='rojo'>mandan los vendedores</b>",
       "s": 2
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_quien_manda",
+   "texto": "¿Y para qué sirve todo esto? Los máximos y los mínimos te dicen quién tiene el control. Cuando los compradores logran empujar el precio a un máximo nuevo, y los vendedores no logran romper el mínimo anterior, mandan los compradores. Cuando pasa al revés, mandan los vendedores. Tú no tienes que adivinar nada, solo leer quién va ganando la pelea.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "🥊 ¿QUIÉN VA GANANDO?",
+      "s": 0
+     },
+     {
+      "cards": [
+       {
+        "val": "Nuevo máximo + mínimo respetado",
+        "lbl": "Mandan los compradores",
+        "ico": "",
+        "w": 560,
+        "fs": 38,
+        "sub": "",
+        "color": "verde",
+        "s": 2
+       },
+       {
+        "val": "Nuevo mínimo + máximo respetado",
+        "lbl": "Mandan los vendedores",
+        "ico": "",
+        "w": 560,
+        "fs": 38,
+        "sub": "",
+        "color": "rojo",
+        "s": 3
+       }
+      ]
+     },
+     {
+      "h2": "No adivines: <span class='oro'>lee la pelea</span>",
+      "s": 4,
+      "fs": 56
      }
     ],
     "gap": 26
@@ -949,6 +992,59 @@
        ]
       ],
       "fs": 42
+     }
+    ],
+    "gap": 26
+   }
+  },
+  {
+   "v": "v13_venta",
+   "texto": "Y en una venta es el espejo. Si el oro hace un máximo más bajo y luego un mínimo más bajo, no buscas compras porque ya bajó mucho. Esperas un rebote, vendes, y pones el stop encima del máximo protegido. Si el precio cierra con cuerpo por encima de ese máximo, la idea de venta se cancela.",
+   "vis": {
+    "t": "h",
+    "b": [
+     {
+      "pill": "🥇 Y EN UNA VENTA, EL ESPEJO",
+      "s": 0
+     },
+     {
+      "ruta": {
+       "pts": [
+        64,
+        48,
+        56,
+        36,
+        46,
+        28
+       ],
+       "lineas": [
+        [
+         56,
+         "LH · MÁXIMO PROTEGIDO",
+         "oro",
+         1
+        ],
+        [
+         60,
+         "STOP ENCIMA",
+         "rojo",
+         2
+        ],
+        [
+         46,
+         "VENTA EN EL REBOTE",
+         "rojo",
+         2
+        ]
+       ],
+       "w": 1000,
+       "h": 320,
+       "color": "rojo"
+      }
+     },
+     {
+      "p": "Cierra con cuerpo encima → <b class='oro'>se cancela la venta</b>",
+      "s": 3
      }
     ],
     "gap": 26

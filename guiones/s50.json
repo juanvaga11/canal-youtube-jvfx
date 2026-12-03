@@ -46,6 +46,15 @@
    }
   },
   {
+   "v": "s50_x",
+   "texto": "Si lo pones en un número redondo cualquiera, el precio te saca con un simple retroceso, y después sigue a tu favor.",
+   "vis": {
+    "t": "texto",
+    "emoji": "😤",
+    "titulo": "Número cualquiera = <span class='rojo'>te sacan</span>"
+   }
+  },
+  {
    "v": "s50_c",
    "texto": "Mientras no se rompa, la tendencia sigue viva.",
    "vis": {

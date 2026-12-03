@@ -50,6 +50,15 @@
    }
   },
   {
+   "v": "s49_x",
+   "texto": "Primero barren a los que entraron con la mecha, y después el precio se va para el otro lado.",
+   "vis": {
+    "t": "texto",
+    "emoji": "🪤",
+    "titulo": "Primero <span class='rojo'>barren</span>, luego se van"
+   }
+  },
+  {
    "v": "s49_c",
    "texto": "La ruptura cuenta cuando la vela cierra con el cuerpo por encima.",
    "vis": {
